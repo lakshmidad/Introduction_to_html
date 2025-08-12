@@ -3,15 +3,16 @@
 # Kalvium Lab | Introduction to HTML
 
 
-## Challenge 1:
-Add the title to your Page using a H1 tag.
-## Challenge 2:
-Add your image.
-## Challenge 3:
-Add your name using a h2 tag
-## Challenge 4:
-Add a <p> tag to briefly describe yourself. 
+What I have done in this:
+
+•Add the title to your Page using a H1 tag.
+
+•Add your image.
+
+•Add your name using a h2 tag
+
+•Add a <p> tag to briefly describe yourself. 
 
 
 
-Happy Coding Kalvium ❤️
+Happy Coding❤️
